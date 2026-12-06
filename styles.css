@@ -1,2 +1,49 @@
 
 /* Your CSS Code here. */
+body{
+	 font-family:Arial, sans-serif;
+	background-color: #f4f4f9;
+	color:#333;
+	max-width:700px;
+	margin: 30px auto;
+	padding:25px;
+	text-align: center;
+}
+img {
+	width:150px;
+	height:150px;
+	object-fit: cover;
+	border: 3px solid #2c3e50;
+}
+h1{
+	color: #2c3e50;
+	margin-bottom: 10px;
+}
+a {
+	display:inline-block;
+	text-decoration: none;
+	background-color: #0077b5;
+	color:white;
+	padding: 8px 16px;
+	border-radius: 5px;
+	margin-bottom:25px;
+}
+#skills, #projects {
+	background-color:white;
+	padding:20px;
+	margin-bottom: 20px;
+	border-radius: 8px;
+	text-align: left;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+h2 {
+	color: #2c3e50;
+	border-bottom: 2px solid #4f4f9;
+	padding-bottom: 5px;
+}
+ul{
+	padding-left: 20px;
+}
+li {
+	margin-bottom: 8px;
+}
